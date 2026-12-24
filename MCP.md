@@ -144,7 +144,7 @@ other tools read one page per request by design (`findReusableFields` ranks the 
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/fim-portal-cli/blob/main/LICENSING.md)).
 Data: the catalogue is FITKO's (Föderale IT-Kooperation), on behalf of the IT-Planungsrat, and
 the portal publishes no licence for it: `dl-de/zero-2-0` is plausible but not confirmed, and the
